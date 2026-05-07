@@ -1,4 +1,4 @@
-1.Why any is called a "type safety hole" and why unknown is safer
+1.Why any is called a "type safety hole" and why unknown is safer?
 
 In typeScript any means a variable can store any kind of data. When we use any TypeScript stops cheacking the type of the value. Because of this many mistakes can happen in the program. That is why any is called a type safety hole.
 
